@@ -1,0 +1,31 @@
+:root {
+  --navy: #0B2545;
+  --navy-dark: #071930;
+  --green: #138A36;
+  --green-hover: #0E6B29;
+  --bg-light: #F4F6F9;
+  --card-shadow: 0 4px 18px rgba(11, 37, 69, 0.06);
+}
+body { background-color: var(--bg-light); font-family: 'Inter', system-ui, -apple-system, sans-serif; color: #1F2937; }
+.navbar-gov { background-color: var(--navy); }
+.btn-accent { background-color: var(--green); border-color: var(--green); color: #fff; }
+.btn-accent:hover { background-color: var(--green-hover); border-color: var(--green-hover); color: #fff; }
+.hero-section {
+  background: linear-gradient(135deg, var(--navy) 0%, #133B6B 100%);
+  color: #fff; padding: 5rem 0;
+}
+.card-clean { background: #fff; border: none; border-radius: 12px; box-shadow: var(--card-shadow); }
+.stat-card { border-left: 4px solid var(--green); }
+.stat-card.navy { border-left-color: var(--navy); }
+.stat-card.warn { border-left-color: #D97706; }
+.stat-card.danger { border-left-color: #DC2626; }
+.sidebar { min-height: calc(100vh - 64px); background: var(--navy); color: #fff; }
+.sidebar .nav-link { color: rgba(255,255,255,0.82); padding: .65rem 1rem; border-radius: 8px; margin-bottom: 2px; }
+.sidebar .nav-link:hover, .sidebar .nav-link.active { background: rgba(255,255,255,0.12); color: #fff; }
+.timeline { border-left: 3px solid var(--green); padding-left: 1.5rem; margin-left: .5rem; }
+.timeline-item { position: relative; margin-bottom: 1.5rem; }
+.timeline-item::before {
+  content: ''; position: absolute; left: -1.95rem; top: .25rem;
+  width: 14px; height: 14px; border-radius: 50%; background: var(--green); border: 3px solid #fff;
+}
+@media print { .no-print, nav, footer, .sidebar { display: none !important; } }
